@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>영화 콘텐츠 대시보드</title>
-    
+
     <!-- Pretendard 폰트 로드 -->
-    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-    
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -15,7 +17,7 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans:['Pretendard', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
+                        sans: ['Pretendard', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
                     },
                     colors: {
                         // 넷플릭스 스타일의 다크 테마 컬러 커스텀
@@ -34,6 +36,7 @@
         }
     </script>
 </head>
+
 <body class="bg-dark-bg text-gray-100 font-sans antialiased min-h-screen">
 
     <!-- 대시보드 헤더 -->
@@ -56,7 +59,7 @@
 
     <!-- 메인 콘텐츠 영역 -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-        
+
         <div class="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
                 <h2 class="text-3xl font-bold text-white mb-2">실시간 인기 영화</h2>
@@ -64,7 +67,9 @@
             </div>
             <button class="text-sm text-gray-300 hover:text-white flex items-center gap-1 transition-colors">
                 모두 보기
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
             </button>
         </div>
 
@@ -73,16 +78,25 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
 
             <!-- 카드 1: 살목지 (요청 데이터) -->
-            <article class="bg-dark-card border border-dark-border rounded-xl overflow-hidden shadow-lg group cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-gray-500 flex flex-col">
+            <article
+                class="bg-dark-card border border-dark-border rounded-xl overflow-hidden shadow-lg group cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-gray-500 flex flex-col">
                 <div class="relative h-64 w-full overflow-hidden bg-gray-800">
-                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop" alt="살목지 포스터" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
-                    <div class="absolute inset-0 bg-gradient-to-t from-dark-card via-transparent to-transparent opacity-90"></div>
+                    <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop"
+                        alt="살목지 포스터"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-dark-card via-transparent to-transparent opacity-90">
+                    </div>
                 </div>
                 <div class="p-5 flex flex-col flex-grow">
                     <div class="flex justify-between items-start mb-2">
                         <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition-colors">살목지</h3>
                         <span class="flex items-center text-yellow-400 text-sm font-semibold">
-                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                </path>
+                            </svg>
                             4.5
                         </span>
                     </div>
@@ -92,12 +106,66 @@
                     </div>
                     <!-- 시놉시스 (line-clamp-3 적용) -->
                     <p class="text-sm text-gray-400 line-clamp-3 leading-relaxed mb-4">
-                        저주받은 땅 '살목지'에 발을 들인 일행이 겪는 기이하고 끔찍한 공포를 그린 미스터리 호러 스릴러. 안개가 걷히지 않는 그곳에서 오랫동안 숨겨져 있던 끔찍한 진실과 마주하게 된다. 탈출구는 어디에도 없다.
+                        저주받은 땅 '살목지'에 발을 들인 일행이 겪는 기이하고 끔찍한 공포를 그린 미스터리 호러 스릴러. 안개가 걷히지 않는 그곳에서 오랫동안 숨겨져 있던 끔찍한 진실과 마주하게
+                        된다. 탈출구는 어디에도 없다.
                     </p>
                     <div class="mt-auto pt-4 border-t border-dark-border">
-                        <button class="w-full bg-gray-800 hover:bg-brand-red text-white text-sm font-semibold py-2.5 rounded transition-colors duration-300">상세 보기</button>
+                        <button
+                            class="w-full bg-gray-800 hover:bg-brand-red text-white text-sm font-semibold py-2.5 rounded transition-colors duration-300">상세
+                            보기</button>
                     </div>
                 </div>
             </article>
-
+            <!-- 카드 1: 살목지 (요청 데이터) -->
+            <article
+                class="bg-dark-card border border-dark-border rounded-xl overflow-hidden shadow-lg group cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:border-gray-500 flex flex-col">
+                <div class="relative h-64 w-full overflow-hidden bg-gray-800">
+                    <img src="https://image.cine21.com/resize/cine21/poster/2026/0204/15_31_19__6982e7b7adfbb[X280,400].jpg"
+                        alt="살목지 포스터"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-dark-card via-transparent to-transparent opacity-90">
+                    </div>
+                </div>
+                <div class="p-5 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-bold text-white group-hover:text-brand-red transition-colors">왕과 사는 남자</h3>
+                        <span class="flex items-center text-yellow-400 text-sm font-semibold">
+                            <svg class="w-4 h-4 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                <path
+                                    d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z">
+                                </path>
+                            </svg>
+                            4.5
+                        </span>
+                    </div>
+                    <div class="flex items-center gap-2 mb-3 text-xs">
+                        <span class="px-2 py-1 bg-gray-800 border border-gray-600 rounded text-gray-300">공포/스릴러</span>
+                        <span class="text-gray-400">2026. 06. 15</span>
+                    </div>
+                    <!-- 시놉시스 (line-clamp-3 적용) -->
+                    <p class="text-sm text-gray-400 line-clamp-3 leading-relaxed mb-4">
+                        “나는 이제 어디로 갑니까…”
+                        
+                        계유정난이 조선을 뒤흔들고
+                        어린 왕 이홍위는 왕위에서 쫓겨나 유배길에 오른다.
+                        
+                        “무슨 수를 쓰더라도 그 대감을 우리 광천골로 오게 해야지”
+                        
+                        한편, 강원도 영월 산골 마을 광천골의 촌장 엄흥도는
+                        먹고 살기 힘든 마을 사람들을 위해 청령포를 유배지로 만들기 위해 노력한다.
+                        그러나 촌장이 부푼 꿈으로 맞이한 이는 왕위에서 쫓겨난 이홍위였다.
+                        유배지를 지키는 보수주인으로서 그의 모든 일상을 감시해야만 하는 촌장은
+                        삶의 의지를 잃어버린 이홍위가 점점 신경 쓰이는데…
+                        
+                        1457년 청령포, 역사가 지우려 했던 이야기
+                        <왕과 사는 남자>
+                    </p>
+                    <div class="mt-auto pt-4 border-t border-dark-border">
+                        <button
+                            class="w-full bg-gray-800 hover:bg-brand-red text-white text-sm font-semibold py-2.5 rounded transition-colors duration-300">상세
+                            보기</button>
+                    </div>
+                </div>
+            </article>
             <!--
